@@ -10,7 +10,7 @@ Este es un proyecto de desarrollo web creado para la asignatura de **Mariana Oca
 
 ### Historia de la Marca
 
-NaturaSlice nació de una chispa de curiosidad en una mesa familiar. Mientras compartía una comida con mi hermana, nos dimos cuenta de que faltaba un snack que fuera genuinamente saludable sin sacrificar el placer de un buen sabor. Tras meses de experimentar con ingredientes naturales, encontramos la receta ideal que equilibra nutrición y ese **"crunch" irresistible**.
+NaturaCrunch nació de una chispa de curiosidad en una mesa familiar. Mientras compartía una comida con mi hermana, nos dimos cuenta de que faltaba un snack que fuera genuinamente saludable sin sacrificar el placer de un buen sabor. Tras meses de experimentar con ingredientes naturales, encontramos la receta ideal que equilibra nutrición y ese **"crunch" irresistible**.
 
 ---
 
@@ -41,7 +41,7 @@ El proyecto no es solo una página estática; incluye **lógica de interacción 
 
 ## 📁 Estructura de Archivos
 
-/NaturaSlice
+/NaturaCrunch
 │   index.html        # Página de inicio y hero
 │   nosotros.html     # Historia y valores de la empresa
 │   productos.html    # Catálogo con filtros y carrito flotante

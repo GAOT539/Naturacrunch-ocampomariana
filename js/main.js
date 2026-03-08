@@ -1,4 +1,4 @@
-// --- NATURASLICE CENTRAL JS ---
+// --- NaturaCrunch CENTRAL JS ---
 
 // 1. Inicializar animaciones AOS (Asegura que esto esté arriba)
 if (typeof AOS !== 'undefined') {
@@ -25,7 +25,7 @@ if (navbar) {
 // ============================================================
 
 // A. Inyectar estilos CSS para el Toast directamente en el HEAD
-// Esto mantiene la estética de NaturaSlice sin editar el archivo CSS externo.
+// Esto mantiene la estética de NaturaCrunch sin editar el archivo CSS externo.
 const toastStyles = `
     /* Contenedor principal de Toasts (esquina inferior derecha) */
     #ns-toast-container {
@@ -66,7 +66,7 @@ const toastStyles = `
 
     /* Icono de check verde */
     .ns-toast i {
-        color: #76b852; /* Verde NaturaSlice */
+        color: #76b852; /* Verde NaturaCrunch */
         font-size: 1.2rem;
     }
 `;
